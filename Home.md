@@ -1,1 +1,1 @@
-Welcome to the wiki for Pac Macro's server!
+Welcome to the wiki for PacMacro's server!

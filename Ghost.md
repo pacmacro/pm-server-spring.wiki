@@ -1,20 +1,24 @@
-# Create a new ghost
+# API Documentation for Ghosts
 
-Description: Creates a new ghost at the given latitude/longitude pair. A randomized, positive ID is returned (integer-size) which uniquely identifies the ghost.
+## Create a new ghost
 
-Method: `POST`
+### Description
+Creates a new ghost at the given latitude/longitude pair. A randomized, positive ID is returned (integer-size) which uniquely identifies the ghost.
 
-Mapping: `/ghost/{latitude}/{longitude}`
+### Method
+`POST`
 
-Response codes:
+### Mapping
+`/ghost/{latitude}/{longitude}`
 
+### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Created new ghost successfully |
 | `500 Internal Server Error` | No further ghosts can be created |
 | | The server crapped itself |
 
-Response body:
+### Response body
 ```
 {
 	"id" : 12345
@@ -23,23 +27,25 @@ Response body:
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/post_new_ghost.sh)
 
-# Delete a ghost
+## Delete a ghost
 
-Description: Removes a ghost permanently using its ID.
+### Description
+Removes a ghost permanently using its ID.
 
-Method: `DELETE`
+### Method
+`DELETE`
 
-Mapping: `/ghost/{id}`
+### Mapping
+`/ghost/{id}`
 
-Response codes:
-
+### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Deleted ghost successfully |
 | `404 Not Found` | No ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-Response body:
+### Response body
 ```
 {
 }
@@ -47,23 +53,25 @@ Response body:
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/delete_ghost_by_id.sh)
 
-# Set ghost location
+## Set ghost location
 
-Description: Updates the location of a ghost (identified by its ID) to a new latitude/longitude pair.
+### Description
+Updates the location of a ghost (identified by its ID) to a new latitude/longitude pair.
 
-Method: `PUT`
+### Method
+`PUT`
 
-Mapping: `/ghost/{id}/{latitude}/{longitude}`
+### Mapping
+`/ghost/{id}/{latitude}/{longitude}`
 
-Response codes:
-
+### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Changed ghost's location successfully |
 | `404 Not Found` | No ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-Response body:
+### Response body
 ```
 {
 }
@@ -71,23 +79,25 @@ Response body:
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/put_location_by_id.sh)
 
-# Get ghost location
+## Get ghost location
 
-Description: Returns the current location of the ghost (identified by its ID) as a latitude/longitude pair.
+### Description
+Returns the current location of the ghost (identified by its ID) as a latitude/longitude pair.
 
-Method: `GET`
+### Method
+`GET`
 
-Mapping: `/ghost/{id}/location`
+### Mapping
+`/ghost/{id}/location`
 
-Response codes:
-
+### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved ghost's location successfully |
 | `404 Not Found` | No ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-Response body:
+### Response body
 ```
 {
 	"id" : 12345,
@@ -100,22 +110,24 @@ Response body:
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/get_location_by_id.sh)
 
-# Get all ghost locations
+## Get all ghost locations
 
-Description: Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
+### Description
+Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 
-Method: `GET`
+### Method
+`GET`
 
-Mapping: `/ghost/locations`
+### Mapping
+`/ghost/locations`
 
-Response codes:
-
+### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved all ghosts' locations successfully |
 | `500 Internal Server Error` | The server crapped itself |
 
-Response body:
+### Response body
 ```
 {
 	{

@@ -1,19 +1,23 @@
-# Get the home page
+# API Documentation for the Home Page
 
-Description: Retrieves the Pac Macro home page.
+## Get the home page
 
-Method: `GET`
+### Description
+Retrieves the Pac Macro home page.
 
-Mapping: `/`
+### Method
+`GET`
 
-Response codes:
+### Mapping
+`/`
 
+### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Response was created |
 | `500 Internal Server Error` | The server crapped itself |
 
-Response body:
+### Response body
 ```
 {
 	"Welcome to the Pac Macro server!"

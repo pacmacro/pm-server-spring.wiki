@@ -1,5 +1,7 @@
 # Create a new ghost
 
+Description: Creates a new ghost at the given latitude/longitude pair. A randomized, positive ID is returned (integer-size) which uniquely identifies the ghost.
+
 Method: `POST`
 
 Mapping: `/ghost/{latitude}/{longitude}`
@@ -23,6 +25,8 @@ Response body:
 
 # Delete a ghost
 
+Description: Removes a ghost permanently using its ID.
+
 Method: `DELETE`
 
 Mapping: `/ghost/{id}`
@@ -45,6 +49,8 @@ Response body:
 
 # Set ghost location
 
+Description: Updates the location of a ghost (identified by its ID) to a new latitude/longitude pair.
+
 Method: `PUT`
 
 Mapping: `/ghost/{id}/{latitude}/{longitude}`
@@ -66,6 +72,8 @@ Response body:
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/put_location_by_id.sh)
 
 # Get ghost location
+
+Description: Returns the current location of the ghost (identified by its ID) as a latitude/longitude pair.
 
 Method: `GET`
 
@@ -93,6 +101,8 @@ Response body:
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/get_location_by_id.sh)
 
 # Get all ghost locations
+
+Description: Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 
 Method: `GET`
 

@@ -2,7 +2,7 @@
 
 Method: `POST`
 
-Mapping: `/{latitude}/{longitude}`
+Mapping: `/ghost/{latitude}/{longitude}`
 
 Response codes:
 
@@ -25,7 +25,7 @@ Response body:
 
 Method: `DELETE`
 
-Mapping: `/{id}`
+Mapping: `/ghost/{id}`
 
 Response codes:
 

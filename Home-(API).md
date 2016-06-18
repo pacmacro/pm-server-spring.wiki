@@ -17,3 +17,5 @@ Response body:
 	"Welcome to the Pac Macro server!"
 }
 ```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/home/get_home.sh)

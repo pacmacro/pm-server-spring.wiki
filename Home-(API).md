@@ -1,5 +1,7 @@
 # Get the home page
 
+Description: Retrieves the Pac Macro home page.
+
 Method: `GET`
 
 Mapping: `/`

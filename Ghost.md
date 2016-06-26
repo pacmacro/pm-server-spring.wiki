@@ -3,7 +3,8 @@
 ## Create a new ghost
 
 ### Description
-Creates a new ghost at the given latitude/longitude pair. A randomized, positive ID is returned (integer-size) which uniquely identifies the ghost.
+Creates a new ghost at the given latitude/longitude pair.  
+A randomized, positive ID is returned (integer-size) which uniquely identifies the ghost.
 
 ### Method
 `POST`
@@ -53,7 +54,7 @@ Removes a ghost permanently using its ID.
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/delete_ghost_by_id.sh)
 
-## Get ghost location
+## Get a Ghost's location
 
 ### Description
 Returns the current location of the ghost (identified by its ID) as a latitude/longitude pair.
@@ -84,7 +85,7 @@ Returns the current location of the ghost (identified by its ID) as a latitude/l
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/get_location_by_id.sh)
 
-## Get all ghost locations
+## Get all Ghosts' locations
 
 ### Description
 Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
@@ -123,7 +124,7 @@ Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/get_all_locations.sh)
 
-## Set ghost location
+## Set a Ghost's location
 
 ### Description
 Updates the location of a ghost (identified by its ID) to a new latitude/longitude pair.

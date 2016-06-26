@@ -26,3 +26,30 @@ A Pacman must not yet exist; if it does, then the `DELETE` method must be called
 ```
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/post_new_pacman.sh)
+
+## Delete the Pacman
+
+### Description
+Deletes the current Pacman.
+A Pacman must currently exist.
+
+### Method
+`DELETE`
+
+### Mapping
+`/pacman`
+
+### Response codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Deleted the Pacman successfully |
+| `404 Not Found` | No Pacman exists |
+| `500 Internal Server Error` | The server crapped itself |
+
+### Response body
+```
+{
+}
+```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/delete_pacman.sh)

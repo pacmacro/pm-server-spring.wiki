@@ -1,4 +1,4 @@
-# API Documentation for Pacman (Not Yet Implemented)
+# API Documentation for Pacman
 
 ## Create a new Pacman
 

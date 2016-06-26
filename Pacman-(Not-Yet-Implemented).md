@@ -53,3 +53,32 @@ A Pacman must currently exist.
 ```
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/delete_pacman.sh)
+
+## Get the Pacman's location
+
+### Description
+Retrieves the location of the Pacman.
+A Pacman must currently exist.
+
+### Method
+`GET`
+
+### Mapping
+`/pacman/location`
+
+### Response codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Retrieved the location of the Pacman successfully |
+| `404 Not Found` | No Pacman exists |
+| `500 Internal Server Error` | The server crapped itself |
+
+### Response body
+```
+{
+    "latitude" : 123.45,
+    "longitude" : 543.21
+}
+```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/get_pacman_location.sh)

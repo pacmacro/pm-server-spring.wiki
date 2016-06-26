@@ -16,8 +16,8 @@ A randomized, positive ID is returned (integer-size) which uniquely identifies t
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Created new ghost successfully |
-| `500 Internal Server Error` | No further ghosts can be created |
-| | The server crapped itself |
+| `409 Conflict` | No further ghosts can be created |
+| `500 Internal Server Error` | The server crapped itself |
 
 ### Response body
 ```

@@ -30,7 +30,7 @@ A Pacman must not yet exist; if it does, then the `DELETE` method must be called
 ## Delete the Pacman
 
 ### Description
-Deletes the current Pacman.
+Deletes the current Pacman.  
 A Pacman must currently exist.
 
 ### Method
@@ -57,7 +57,7 @@ A Pacman must currently exist.
 ## Get the Pacman's location
 
 ### Description
-Retrieves the location of the Pacman.
+Retrieves the location of the Pacman.  
 A Pacman must currently exist.
 
 ### Method
@@ -82,3 +82,30 @@ A Pacman must currently exist.
 ```
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/get_pacman_location.sh)
+
+## Set the Pacman's location
+
+### Description
+Updates the location of the Pacman.  
+A Pacman must currently exist.
+
+### Method
+`PUT`
+
+### Mapping
+`/pacman/location/{latitude}/{longitude}`
+
+### Response codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Updated the location of the Pacman successfully |
+| `404 Not Found` | No Pacman exists |
+| `500 Internal Server Error` | The server crapped itself |
+
+### Response body
+```
+{
+}
+```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/put_pacman_location.sh)

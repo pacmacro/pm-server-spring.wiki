@@ -53,32 +53,6 @@ Removes a ghost permanently using its ID.
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/delete_ghost_by_id.sh)
 
-## Set ghost location
-
-### Description
-Updates the location of a ghost (identified by its ID) to a new latitude/longitude pair.
-
-### Method
-`PUT`
-
-### Mapping
-`/ghost/{id}/{latitude}/{longitude}`
-
-### Response codes
-| HTTP Status Code | Meanings |
-| --- | --- |
-| `200 OK` | Changed ghost's location successfully |
-| `404 Not Found` | No ghost with that ID exists |
-| `500 Internal Server Error` | The server crapped itself |
-
-### Response body
-```
-{
-}
-```
-
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/put_location_by_id.sh)
-
 ## Get ghost location
 
 ### Description
@@ -148,3 +122,29 @@ Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 ```
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/get_all_locations.sh)
+
+## Set ghost location
+
+### Description
+Updates the location of a ghost (identified by its ID) to a new latitude/longitude pair.
+
+### Method
+`PUT`
+
+### Mapping
+`/ghost/{id}/{latitude}/{longitude}`
+
+### Response codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Changed ghost's location successfully |
+| `404 Not Found` | No ghost with that ID exists |
+| `500 Internal Server Error` | The server crapped itself |
+
+### Response body
+```
+{
+}
+```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/put_location_by_id.sh)

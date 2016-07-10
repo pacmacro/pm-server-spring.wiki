@@ -10,12 +10,21 @@ A randomized, positive ID is returned (integer-size) which uniquely identifies t
 `POST`
 
 ### Mapping
-`/ghost/{latitude}/{longitude}`
+`/ghost`
+
+### Request body
+```
+{
+	"latitude" : 12345.54321,
+	"longitude" : 54321.12345
+}
+```
 
 ### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Created new ghost successfully |
+| `400 Bad Request` | Request body is incorrectly formed |
 | `409 Conflict` | No further ghosts can be created |
 | `500 Internal Server Error` | The server crapped itself |
 
@@ -133,12 +142,21 @@ Updates the location of a ghost (identified by its ID) to a new latitude/longitu
 `PUT`
 
 ### Mapping
-`/ghost/{id}/{latitude}/{longitude}`
+`/ghost/{id}/location`
+
+### Request body
+```
+{
+	"latitude" : 12345.54321,
+	"longitude" : 54321.12345
+}
+```
 
 ### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Changed ghost's location successfully |
+| `400 Bad Request` | Request body is incorrectly formed |
 | `404 Not Found` | No ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
@@ -148,4 +166,4 @@ Updates the location of a ghost (identified by its ID) to a new latitude/longitu
 }
 ```
 
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/put_location_by_id.sh)
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/put_ghost_location_by_id.sh)

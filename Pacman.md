@@ -10,12 +10,21 @@ A Pacman must not yet exist; if it does, then the `DELETE` method must be called
 `POST`
 
 ### Mapping
-`/pacman/{latitude}/{longitude}`
+`/pacman`
+
+### Request body
+```
+{
+	"latitude" : 12345.54321,
+	"longitude" : 54321.12345
+}
+```
 
 ### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Created new Pacman successfully |
+| `400 Bad Request` | Request body is incorrectly formed |
 | `409 Conflict` | A Pacman already exists |
 | `500 Internal Server Error` | The server crapped itself |
 
@@ -93,12 +102,21 @@ A Pacman must currently exist.
 `PUT`
 
 ### Mapping
-`/pacman/location/{latitude}/{longitude}`
+`/pacman/location`
+
+### Request body
+```
+{
+	"latitude" : 12345.54321,
+	"longitude" : 54321.12345
+}
+```
 
 ### Response codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Updated the location of the Pacman successfully |
+| `400 Bad Request` | Request body is incorrectly formed |
 | `404 Not Found` | No Pacman exists |
 | `500 Internal Server Error` | The server crapped itself |
 

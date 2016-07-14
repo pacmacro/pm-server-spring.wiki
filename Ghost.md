@@ -100,7 +100,7 @@ Returns the current location of the ghost (identified by its ID) as a latitude/l
 | `404 Not Found` | No ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-### JSON body
+#### JSON body
 ```
 {
 	"id" : 12345,

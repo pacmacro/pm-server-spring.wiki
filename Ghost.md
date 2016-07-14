@@ -6,19 +6,21 @@
 Creates a new ghost at the given latitude/longitude pair.  
 A randomized, positive ID is returned (integer-size) which uniquely identifies the ghost.
 
-### Method
+### Request
+
+#### Method
 `POST`
 
-### Mapping
+#### Mapping
 `/ghost`
 
-### Request headers
+#### Headers
 
 | Field | Value(s) |
 | --- | --- |
 | Content-Type | application/json |
 
-### Request body
+#### JSON body
 ```
 {
 	"latitude" : 12345.54321,
@@ -26,7 +28,9 @@ A randomized, positive ID is returned (integer-size) which uniquely identifies t
 }
 ```
 
-### Response codes
+### Response
+
+#### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Created new ghost successfully |
@@ -34,7 +38,7 @@ A randomized, positive ID is returned (integer-size) which uniquely identifies t
 | `409 Conflict` | No further ghosts can be created |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+#### JSON body
 ```
 {
 	"id" : 12345
@@ -48,20 +52,25 @@ A randomized, positive ID is returned (integer-size) which uniquely identifies t
 ### Description
 Removes a ghost permanently using its ID.
 
-### Method
+### Request
+
+#### Method
 `DELETE`
 
-### Mapping
+#### Mapping
+
 `/ghost/{id}`
 
-### Response codes
+### Response
+
+#### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Deleted ghost successfully |
 | `404 Not Found` | No ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+#### JSON body
 ```
 {
 }
@@ -74,20 +83,24 @@ Removes a ghost permanently using its ID.
 ### Description
 Returns the current location of the ghost (identified by its ID) as a latitude/longitude pair.
 
-### Method
+### Request
+
+#### Method
 `GET`
 
-### Mapping
+#### Mapping
 `/ghost/{id}/location`
 
-### Response codes
+### Response
+
+#### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved ghost's location successfully |
 | `404 Not Found` | No ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+### JSON body
 ```
 {
 	"id" : 12345,
@@ -105,19 +118,23 @@ Returns the current location of the ghost (identified by its ID) as a latitude/l
 ### Description
 Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 
-### Method
+### Request
+
+#### Method
 `GET`
 
-### Mapping
+#### Mapping
 `/ghost/locations`
 
-### Response codes
+### Response
+
+#### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved all ghosts' locations successfully |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+#### JSON body
 ```
 {
 	{
@@ -144,19 +161,21 @@ Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 ### Description
 Updates the location of a ghost (identified by its ID) to a new latitude/longitude pair.
 
-### Method
+### Request
+
+#### Method
 `PUT`
 
-### Mapping
+#### Mapping
 `/ghost/{id}/location`
 
-### Request headers
+#### Headers
 
 | Field | Value(s) |
 | --- | --- |
 | Content-Type | application/json |
 
-### Request body
+#### JSON body
 ```
 {
 	"latitude" : 12345.54321,
@@ -164,7 +183,9 @@ Updates the location of a ghost (identified by its ID) to a new latitude/longitu
 }
 ```
 
-### Response codes
+### Response
+
+#### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Changed ghost's location successfully |
@@ -172,7 +193,7 @@ Updates the location of a ghost (identified by its ID) to a new latitude/longitu
 | `404 Not Found` | No ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+#### JSON body
 ```
 {
 }

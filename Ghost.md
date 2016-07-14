@@ -12,7 +12,7 @@ A randomized, positive ID is returned (integer-size) which uniquely identifies t
 ### Mapping
 `/ghost`
 
-#### Request headers
+### Request headers
 
 | Field | Value(s) |
 | --- | --- |
@@ -150,7 +150,7 @@ Updates the location of a ghost (identified by its ID) to a new latitude/longitu
 ### Mapping
 `/ghost/{id}/location`
 
-#### Request headers
+### Request headers
 
 | Field | Value(s) |
 | --- | --- |

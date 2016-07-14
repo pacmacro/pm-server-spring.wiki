@@ -12,6 +12,12 @@ A Pacman must not yet exist; if it does, then the `DELETE` method must be called
 ### Mapping
 `/pacman`
 
+### Request headers
+
+| Field | Value(s) |
+| --- | --- |
+| Content-Type | application/json |
+
 ### Request body
 ```
 {
@@ -103,6 +109,12 @@ A Pacman must currently exist.
 
 ### Mapping
 `/pacman/location`
+
+### Request headers
+
+| Field | Value(s) |
+| --- | --- |
+| Content-Type | application/json |
 
 ### Request body
 ```

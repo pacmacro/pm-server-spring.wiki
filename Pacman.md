@@ -6,19 +6,21 @@
 Creates a new Pacman at the given latitude/longitude pair.  
 A Pacman must not yet exist; if it does, then the `DELETE` method must be called first.
 
-### Method
+### Request
+
+#### Method
 `POST`
 
-### Mapping
+#### Mapping
 `/pacman`
 
-### Request headers
+#### Headers
 
 | Field | Value(s) |
 | --- | --- |
 | Content-Type | application/json |
 
-### Request body
+### JSON body
 ```
 {
 	"latitude" : 12345.54321,
@@ -26,7 +28,9 @@ A Pacman must not yet exist; if it does, then the `DELETE` method must be called
 }
 ```
 
-### Response codes
+### Response
+
+#### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Created new Pacman successfully |
@@ -34,7 +38,7 @@ A Pacman must not yet exist; if it does, then the `DELETE` method must be called
 | `409 Conflict` | A Pacman already exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+#### JSON body
 ```
 {
 }
@@ -48,20 +52,24 @@ A Pacman must not yet exist; if it does, then the `DELETE` method must be called
 Deletes the current Pacman.  
 A Pacman must currently exist.
 
-### Method
+### Request
+
+#### Method
 `DELETE`
 
-### Mapping
+#### Mapping
 `/pacman`
 
-### Response codes
+### Response
+
+#### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Deleted the Pacman successfully |
 | `404 Not Found` | No Pacman exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+#### JSON body
 ```
 {
 }
@@ -75,20 +83,24 @@ A Pacman must currently exist.
 Retrieves the location of the Pacman.  
 A Pacman must currently exist.
 
-### Method
+### Request
+
+#### Method
 `GET`
 
-### Mapping
+#### Mapping
 `/pacman/location`
 
-### Response codes
+### Response
+
+#### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved the location of the Pacman successfully |
 | `404 Not Found` | No Pacman exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+#### JSON body
 ```
 {
     "latitude" : 123.45,
@@ -104,19 +116,21 @@ A Pacman must currently exist.
 Updates the location of the Pacman.  
 A Pacman must currently exist.
 
-### Method
+### Request
+
+#### Method
 `PUT`
 
-### Mapping
+#### Mapping
 `/pacman/location`
 
-### Request headers
+#### Headers
 
 | Field | Value(s) |
 | --- | --- |
 | Content-Type | application/json |
 
-### Request body
+#### JSON body
 ```
 {
 	"latitude" : 12345.54321,
@@ -124,7 +138,9 @@ A Pacman must currently exist.
 }
 ```
 
-### Response codes
+### Response
+
+#### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Updated the location of the Pacman successfully |
@@ -132,7 +148,7 @@ A Pacman must currently exist.
 | `404 Not Found` | No Pacman exists |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+#### JSON body
 ```
 {
 }

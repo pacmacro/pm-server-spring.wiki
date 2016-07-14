@@ -5,19 +5,23 @@
 ### Description
 Retrieves the Pac Macro home page.
 
-### Method
+### Request
+
+#### Method
 `GET`
 
-### Mapping
+#### Mapping
 `/`
 
-### Response codes
+### Response
+
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Response was created |
 | `500 Internal Server Error` | The server crapped itself |
 
-### Response body
+### JSON body
 ```
 {
 	"Welcome to the Pac Macro server!"

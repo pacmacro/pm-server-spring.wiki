@@ -12,6 +12,12 @@ A randomized, positive ID is returned (integer-size) which uniquely identifies t
 ### Mapping
 `/ghost`
 
+#### Request headers
+
+| Field | Value(s) |
+| --- | --- |
+| Content-Type | application/json |
+
 ### Request body
 ```
 {
@@ -143,6 +149,12 @@ Updates the location of a ghost (identified by its ID) to a new latitude/longitu
 
 ### Mapping
 `/ghost/{id}/location`
+
+#### Request headers
+
+| Field | Value(s) |
+| --- | --- |
+| Content-Type | application/json |
 
 ### Request body
 ```

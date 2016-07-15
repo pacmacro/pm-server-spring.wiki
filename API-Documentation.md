@@ -15,7 +15,7 @@ An error response will have a response body similar to this:
 }
 ```
 
-###### Custom Footer
+###### Warning
 
 ```
 //$,  $,     ,

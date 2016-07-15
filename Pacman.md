@@ -20,7 +20,7 @@ A Pacman must not yet exist; if it does, then the `DELETE` method must be called
 | --- | --- |
 | Content-Type | application/json |
 
-### JSON body
+#### JSON body
 ```
 {
 	"latitude" : 12345.54321,

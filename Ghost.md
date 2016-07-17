@@ -1,10 +1,10 @@
 # API Documentation for Ghosts
 
-## Create a new ghost
+## Create a new Ghost
 
 ### Description
-Creates a new ghost at the given latitude/longitude pair.  
-A randomized, positive ID is returned (integer-size) which uniquely identifies the ghost.
+Creates a new Ghost at the given latitude/longitude pair.  
+A randomized, positive ID is returned (integer-size) which uniquely identifies the Ghost.
 
 ### Request
 
@@ -33,9 +33,9 @@ A randomized, positive ID is returned (integer-size) which uniquely identifies t
 #### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
-| `200 OK` | Created new ghost successfully |
+| `200 OK` | Created new Ghost successfully |
 | `400 Bad Request` | Request body is incorrectly formed |
-| `409 Conflict` | No further ghosts can be created |
+| `409 Conflict` | No further Ghosts can be created |
 | `500 Internal Server Error` | The server crapped itself |
 
 #### JSON body
@@ -47,10 +47,10 @@ A randomized, positive ID is returned (integer-size) which uniquely identifies t
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/post_new_ghost.sh)
 
-## Delete a ghost
+## Delete a Ghost
 
 ### Description
-Removes a ghost permanently using its ID.
+Removes a Ghost permanently using its ID.
 
 ### Request
 
@@ -66,8 +66,8 @@ Removes a ghost permanently using its ID.
 #### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
-| `200 OK` | Deleted ghost successfully |
-| `404 Not Found` | No ghost with that ID exists |
+| `200 OK` | Deleted Ghost successfully |
+| `404 Not Found` | No Ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
 #### JSON body
@@ -81,7 +81,7 @@ Removes a ghost permanently using its ID.
 ## Get a Ghost's location
 
 ### Description
-Returns the current location of the ghost (identified by its ID) as a latitude/longitude pair.
+Returns the current location of the Ghost (identified by its ID) as a latitude/longitude pair.
 
 ### Request
 
@@ -96,8 +96,8 @@ Returns the current location of the ghost (identified by its ID) as a latitude/l
 #### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
-| `200 OK` | Retrieved ghost's location successfully |
-| `404 Not Found` | No ghost with that ID exists |
+| `200 OK` | Retrieved Ghost's location successfully |
+| `404 Not Found` | No Ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
 #### JSON body
@@ -116,7 +116,7 @@ Returns the current location of the ghost (identified by its ID) as a latitude/l
 ## Get all Ghosts' locations
 
 ### Description
-Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
+Returns a list of all Ghosts' IDs and locations, as latitude/longitude pairs.
 
 ### Request
 
@@ -131,7 +131,7 @@ Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 #### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
-| `200 OK` | Retrieved all ghosts' locations successfully |
+| `200 OK` | Retrieved all Ghosts' locations successfully |
 | `500 Internal Server Error` | The server crapped itself |
 
 #### JSON body
@@ -159,7 +159,7 @@ Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 ## Set a Ghost's location
 
 ### Description
-Updates the location of a ghost (identified by its ID) to a new latitude/longitude pair.
+Updates the location of a Ghost (identified by its ID) to a new latitude/longitude pair.
 
 ### Request
 
@@ -188,9 +188,9 @@ Updates the location of a ghost (identified by its ID) to a new latitude/longitu
 #### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
-| `200 OK` | Changed ghost's location successfully |
+| `200 OK` | Changed Ghost's location successfully |
 | `400 Bad Request` | Request body is incorrectly formed |
-| `404 Not Found` | No ghost with that ID exists |
+| `404 Not Found` | No Ghost with that ID exists |
 | `500 Internal Server Error` | The server crapped itself |
 
 #### JSON body

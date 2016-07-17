@@ -3,7 +3,7 @@
 ## Get the home page
 
 ### Description
-Retrieves the Pac Macro home page.
+Returns the Pac Macro home page.
 
 ### Request
 
@@ -18,7 +18,7 @@ Retrieves the Pac Macro home page.
 ### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
-| `200 OK` | Response was created |
+| `200 OK` | Retrieved the home page succesfully |
 | `500 Internal Server Error` | The server crapped itself |
 
 ### JSON body

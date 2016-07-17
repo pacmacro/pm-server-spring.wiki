@@ -136,7 +136,7 @@ Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 
 #### JSON body
 ```
-{
+[
 	{
 		"id" : 11111,
 		"location" : {
@@ -151,7 +151,7 @@ Returns a list of all ghosts' IDs and locations, as latitude/longitude pairs.
 			"longitude" : 666.666
 		}
 	}
-}
+]
 ```
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/get_all_locations.sh)

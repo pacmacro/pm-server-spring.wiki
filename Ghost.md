@@ -103,11 +103,8 @@ Returns the current location of the Ghost (identified by its ID) as a latitude/l
 #### JSON body
 ```
 {
-	"id" : 12345,
-	"location" : {
-		"latitude" : 135.79,
-		"longitude" : 246.80
-	}
+	"latitude" : 135.79,
+	"longitude" : 246.80
 }
 ```
 

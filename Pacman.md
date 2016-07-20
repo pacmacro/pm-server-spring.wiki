@@ -110,6 +110,40 @@ A Pacman must currently exist.
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/get_pacman_location.sh)
 
+## Get the Pacman's state
+
+### Description
+Returns the current state of the Pacman.  
+A Pacman must currently exist.
+
+See the [possible states for a Pacman](https://github.com/pacmacro/pm-server/wiki/States).
+
+### Request
+
+#### Method
+`GET`
+
+#### Mapping
+`/pacman/state`
+
+### Response
+
+#### Codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Retrieved the state of the Pacman successfully |
+| `404 Not Found` | No Pacman exists |
+| `500 Internal Server Error` | The server crapped itself |
+
+#### JSON body
+```
+{
+	"state" : "READY"
+}
+```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/get_pacman_state.sh)
+
 ## Set the Pacman's location
 
 ### Description
@@ -155,3 +189,51 @@ A Pacman must currently exist.
 ```
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/put_pacman_location.sh)
+
+## Set the Pacman's state
+
+### Description
+Updates the state of the Pacman.  
+A Pacman must currently exist.
+
+See the [possible states for a Pacman](https://github.com/pacmacro/pm-server/wiki/States).
+
+### Request
+
+#### Method
+`PUT`
+
+#### Mapping
+`/pacman/state`
+
+#### Headers
+
+| Field | Value(s) |
+| --- | --- |
+| Content-Type | application/json |
+
+#### JSON body
+```
+{
+    "state" : "READY"
+}
+```
+
+### Response
+
+#### Codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Updated the state of the Pacman successfully |
+| `400 Bad Request` | Request body is incorrectly formed |
+| | The given state was invalid |
+| `404 Not Found` | No Pacman exists |
+| `500 Internal Server Error` | The server crapped itself |
+
+#### JSON body
+```
+{
+}
+```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacman/put_pacman_state.sh)

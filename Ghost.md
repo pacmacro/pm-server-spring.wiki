@@ -153,6 +153,78 @@ Returns a list of all Ghosts' IDs and locations, as latitude/longitude pairs.
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/get_all_locations.sh)
 
+## Get a Ghost's state
+
+### Description
+Returns the current state of the Ghost (identified by its ID).
+
+See the [possible states for a Ghost](https://github.com/pacmacro/pm-server/wiki/States).
+
+### Request
+
+#### Method
+`GET`
+
+#### Mapping
+`/ghost/{id}/state`
+
+### Response
+
+#### Codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Retrieved Ghost's state successfully |
+| `404 Not Found` | No Ghost with that ID exists |
+| `500 Internal Server Error` | The server crapped itself |
+
+#### JSON body
+```
+{
+	"state" : "UNINITIALIZED"
+}
+```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/get_ghost_state_by_id.sh)
+
+## Get all Ghosts' states
+
+### Description
+Returns a list of all Ghosts' IDs and states.
+
+See the [possible states for a Ghost](https://github.com/pacmacro/pm-server/wiki/States).
+
+### Request
+
+#### Method
+`GET`
+
+#### Mapping
+`/ghost/states`
+
+### Response
+
+#### Codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Retrieved states of all Ghosts successfully |
+| `500 Internal Server Error` | The server crapped itself |
+
+#### JSON body
+```
+[
+	{
+		"id" : 11111,
+		"state" : "ACTIVE"
+	},
+	{
+		"id" : 22222,
+		"state" : "CAPTURED"
+	}
+]
+```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/get_all_ghost_states.sh)
+
 ## Set a Ghost's location
 
 ### Description
@@ -197,3 +269,50 @@ Updates the location of a Ghost (identified by its ID) to a new latitude/longitu
 ```
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/put_ghost_location_by_id.sh)
+
+## Set a Ghost's state
+
+### Description
+Updates the state of a Ghost (identified by its ID) to a new latitude/longitude pair.
+
+See the [possible states for a Ghost](https://github.com/pacmacro/pm-server/wiki/States).
+
+### Request
+
+#### Method
+`PUT`
+
+#### Mapping
+`/ghost/{id}/state`
+
+#### Headers
+
+| Field | Value(s) |
+| --- | --- |
+| Content-Type | application/json |
+
+#### JSON body
+```
+{
+    "state" : "READY"
+}
+```
+
+### Response
+
+#### Codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Changed Ghost's location successfully |
+| `400 Bad Request` | Request body is incorrectly formed |
+| | The given state was invalid or illegal |
+| `404 Not Found` | No Ghost with that ID exists |
+| `500 Internal Server Error` | The server crapped itself |
+
+#### JSON body
+```
+{
+}
+```
+
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/ghost/put_ghost_state_by_id.sh)

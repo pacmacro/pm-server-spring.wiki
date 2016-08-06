@@ -1,6 +1,6 @@
 * [Home](https://github.com/pacmacro/pm-server/wiki)
 * [States](https://github.com/pacmacro/pm-server/wiki/States)
+* [Player Names](https://github.com/pacmacro/pm-server/wiki/Player-Names)
 * [API Documentation](https://github.com/pacmacro/pm-server/wiki/API-Documentation)
   * [Home (API)](https://github.com/pacmacro/pm-server/wiki/Home-(API))
-  * [Ghost](https://github.com/pacmacro/pm-server/wiki/Ghost)
-  * [Pacman](https://github.com/pacmacro/pm-server/wiki/Pacman)
+  * [Players](https://github.com/pacmacro/pm-server/wiki/Players)

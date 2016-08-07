@@ -122,7 +122,7 @@ If a player is at the location (0.0, 0.0), they are in the`UNINITIALIZED` state.
 }
 ```
 
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/get_player_location_by_name.sh)
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/get_player_location.sh)
 
 ## Get all Players' locations
 
@@ -223,7 +223,7 @@ See the [possible states for a Player](https://github.com/pacmacro/pm-server/wik
 }
 ```
 
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/get_player_state_by_name.sh)
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/get_player_state.sh)
 
 ## Get all Players' states
 

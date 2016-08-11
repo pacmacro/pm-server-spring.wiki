@@ -4,3 +4,4 @@
 * [API Documentation](https://github.com/pacmacro/pm-server/wiki/API-Documentation)
   * [Home (API)](https://github.com/pacmacro/pm-server/wiki/Home-(API))
   * [Players](https://github.com/pacmacro/pm-server/wiki/Players)
+  * [Pacdots](https://github.com/pacmacro/pm-server/wiki/Pacdots)

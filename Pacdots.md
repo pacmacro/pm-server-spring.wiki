@@ -36,7 +36,7 @@ A Powerdot is classified as a type of Pacdot.
 	"total" : 30,
 	"eaten" : 23,
 	"uneaten" : 7,
-	"uneatenPowerdots" : "1"
+	"uneatenPowerdots" : 1
 }
 ```
 

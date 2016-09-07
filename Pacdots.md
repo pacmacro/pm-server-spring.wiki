@@ -2,7 +2,7 @@
 
 ## Get Pacdot Count
 
-Before the game begins, all Pacdots will be initialized and uneaten.
+*Note:* Before the game begins, all Pacdots will be initialized and uneaten.
 
 ### Description
 Retrieves the following statistics:

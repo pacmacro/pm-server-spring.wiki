@@ -2,6 +2,7 @@
 * [Gameflow](https://github.com/pacmacro/pm-server/wiki/Gameflow)
 * [States](https://github.com/pacmacro/pm-server/wiki/States)
 * [Player Names](https://github.com/pacmacro/pm-server/wiki/Player-Names)
+* [Pacdot Locations](https://github.com/pacmacro/pm-server/wiki/Pacdot-Locations)
 * [API Documentation](https://github.com/pacmacro/pm-server/wiki/API-Documentation)
   * [Home (API)](https://github.com/pacmacro/pm-server/wiki/Home-(API))
   * [Players](https://github.com/pacmacro/pm-server/wiki/Players)

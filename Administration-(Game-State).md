@@ -30,7 +30,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 }
 ```
 
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/gamestate/get_gamestate.sh)
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/admin/gamestate/get_gamestate.sh)
 
 ## Reset Game
 
@@ -67,7 +67,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 | `409 Conflict` | The game state is already `INITIALIZING` |
 | `500 Internal Server Error` | The server crapped itself |
 
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/gamestate/put_gamestate.sh)
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/admin/gamestate/put_gamestate.sh)
 
 ## Start Game
 
@@ -104,7 +104,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 | `409 Conflict` | The game state is neither `INITIALIZING` nor `PAUSED` |
 | `500 Internal Server Error` | The server crapped itself |
 
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/gamestate/put_gamestate.sh)
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/admin/gamestate/put_gamestate.sh)
 
 ## Pause Game
 
@@ -141,7 +141,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 | `409 Conflict` | The game state is not `IN_PROGRESS` |
 | `500 Internal Server Error` | The server crapped itself |
 
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/gamestate/put_gamestate.sh)
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/admin/gamestate/put_gamestate.sh)
 
 ## Set Winner to Pacman
 
@@ -178,7 +178,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 | `409 Conflict` | The game state is not `IN_PROGRESS` |
 | `500 Internal Server Error` | The server crapped itself |
 
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/gamestate/put_gamestate.sh)
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/admin/gamestate/put_gamestate.sh)
 
 ## Set Winner to Ghosts
 
@@ -215,4 +215,4 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 | `409 Conflict` | The game state is not `IN_PROGRESS` |
 | `500 Internal Server Error` | The server crapped itself |
 
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/gamestate/put_gamestate.sh)
+[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/admin/gamestate/put_gamestate.sh)

@@ -1,4 +1,4 @@
-# API Documentation for Game State
+# API Documentation for Administration (Game State)
 
 ## Get Current State
 
@@ -13,7 +13,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 `GET`
 
 #### Mapping
-`/gamestate`
+`/admin/gamestate`
 
 ### Response
 
@@ -49,7 +49,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 `PUT`
 
 #### Mapping
-`/gamestate`
+`/admin/gamestate`
 
 #### JSON body
 ```
@@ -86,7 +86,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 `PUT`
 
 #### Mapping
-`/gamestate`
+`/admin/gamestate`
 
 #### JSON body
 ```
@@ -123,7 +123,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 `PUT`
 
 #### Mapping
-`/gamestate`
+`/admin/gamestate`
 
 #### JSON body
 ```
@@ -160,7 +160,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 `PUT`
 
 #### Mapping
-`/gamestate`
+`/admin/gamestate`
 
 #### JSON body
 ```
@@ -197,7 +197,7 @@ See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States
 `PUT`
 
 #### Mapping
-`/gamestate`
+`/admin/gamestate`
 
 #### JSON body
 ```

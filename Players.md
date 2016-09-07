@@ -356,7 +356,7 @@ See the [possible states for a Player](https://github.com/pacmacro/pm-server/wik
 ### Description
 Updates the location of a Player to a new latitude/longitude pair.
 
-Updating Pacman's location while the game state is `ACTIVE` and the Pacman is in the `ACTIVE` state will eat any Pacdots and Powerdots within a set distance (0.0005°; 40 metres; length of a mid-sized building) of the new location. If a Powerdot is eaten, the Pacman will be placed in the `POWERUP` state for a set period of time (30 seconds).
+Updating Pacman's location while the game state is `IN_PROGRESS` and the Pacman is in the `ACTIVE` state will eat any Pacdots and Powerdots within a set distance (0.0005°; 40 metres; length of a mid-sized building) of the new location. If a Powerdot is eaten, the Pacman will be placed in the `POWERUP` state for a set period of time (30 seconds).
 
 See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki/Player-Names).
 

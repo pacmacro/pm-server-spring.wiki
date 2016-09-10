@@ -8,9 +8,9 @@ As of the moment, gameflow consists entirely of the following combination of adm
   * Game state `INITIALIZING`
   * All player states `UNINITIALIZED`
   * All Pacdots `eaten == false`
-* All teams choose their characters, changing them from `UNINITIALIZED` to `READY`
-  * Game state changed from `INITIALIZING` to `IN_PROGRESS` (automatically triggered)
-  * All players states changed from `READY` to `ACTIVE` (automatically triggered)
+* Game started **(manually triggered by administrative endpoint)**
+  * Game state changed from `INITIALIZING` to `IN_PROGRESS` (required precondition)
+  * All players with states `READY` changed to `ACTIVE` (automatically triggered)
   * No change to Pacdots
 * Pacman eats a Pacdot (i.e. Pacman's location is updated to be near a Pacdot while the game state is `IN_PROGRESS`)
   * No change to game state

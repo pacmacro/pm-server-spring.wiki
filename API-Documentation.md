@@ -7,12 +7,10 @@ You can bring up the server on your local machine or use the newest stable versi
 An error response will have a response body similar to this:
 
 ```
-{  
-	"timestamp" : 1467823619265,
-	"status" : 404,
-	"error" : "Not Found",
-	"exception" : "com.pm.server.exceptionhttp.NotFoundException",
-	"message" : "No ghost with id 12345.",
-	"path" : "/ghost/12345/location"
+{
+   "timestamp" : 1477126762,
+   "code" : 400,
+   "phrase" : "Bad Request",
+   "message" : "Player Blinky has not yet been selected."
 }
 ```

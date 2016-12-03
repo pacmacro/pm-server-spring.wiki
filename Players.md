@@ -405,7 +405,7 @@ This operation is idempotent (i.e. a Player may be set to the same location they
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/put_player_location.sh)
 
-## Set a Player's state
+## Set a Player's state [ DEPRECATED | Will be moved to Administrative Endpoint ]
 
 ### Description
 Updates the state of a Player.

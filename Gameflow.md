@@ -1,4 +1,4 @@
-To understand Pac Macro as a game and as a way of life, see the [official specification](https://github.com/pacmacro/pm-specification/blob/master/pacmacro-specification.pdf).
+To understand Pac Macro as a way of life, see the [official specification](https://github.com/pacmacro/pm-specification/blob/master/pacmacro-specification.pdf).
 
 # Gameflow
 

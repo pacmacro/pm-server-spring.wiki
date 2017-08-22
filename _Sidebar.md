@@ -7,5 +7,6 @@
   * [Home (API)](https://github.com/pacmacro/pm-server/wiki/Home-(API))
   * [Players](https://github.com/pacmacro/pm-server/wiki/Players)
   * [Pacdots](https://github.com/pacmacro/pm-server/wiki/Pacdots)
+  * [Tagging](https://github.com/pacmacro/pm-server/wiki/Tagging)
   * [Administration](https://github.com/pacmacro/pm-server/wiki/Administration)
     * [Game State Administration](https://github.com/pacmacro/pm-server/wiki/Administration-(Game-State))

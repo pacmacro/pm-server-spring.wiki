@@ -1,5 +1,9 @@
 The Pacdots are coordinates, identified by latitude and longitude, placed at major intersections.
 
+The Downtown Vancouver map is laid out like so:
+
+![Image of Downtown Vancouver pacdot locations](img/map_downtown_vancouver.png)
+
 The 4 corners of the map are:
 * Hastings and Hornby
 * Robson and Hornby

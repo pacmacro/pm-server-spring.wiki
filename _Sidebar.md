@@ -4,6 +4,7 @@
 * [Player Names](https://github.com/pacmacro/pm-server/wiki/Player-Names)
 * [Pacdot Locations](https://github.com/pacmacro/pm-server/wiki/Pacdot-Locations)
   * [Downtown Vancouver Map](https://github.com/pacmacro/pm-server/wiki/Downtown-Vancouver-Map)
+  * [SFU Burnaby Map](https://github.com/pacmacro/pm-server/wiki/SFU-Burnaby-Map)
 * [API Documentation](https://github.com/pacmacro/pm-server/wiki/API-Documentation)
   * [Home (API)](https://github.com/pacmacro/pm-server/wiki/Home-(API))
   * [Players](https://github.com/pacmacro/pm-server/wiki/Players)

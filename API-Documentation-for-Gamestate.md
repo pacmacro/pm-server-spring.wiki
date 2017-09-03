@@ -1,8 +1,6 @@
-# API Documentation for Gamestate
+# Get Game Score
 
-## Get Game Score
-
-### Description
+## Description
 
 Retrieves the current game score.
 
@@ -10,24 +8,24 @@ Retrieves the current game score.
 * An eaten Powerdot is worth 50 points.
 * An eaten Ghost is worth 50 points.
 
-### Request
+## Request
 
-#### Method
+### Method
 `GET`
 
-#### Mapping
+### Mapping
 
 `/gamestate/score`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved game score succesfully |
 | `500 Internal Server Error` | An error occurred which could not be resolved |
 
-#### JSON body
+### JSON body
 ```
 {
 	"score" : 60

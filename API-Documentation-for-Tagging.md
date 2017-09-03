@@ -1,8 +1,6 @@
-# API Documentation for Tagging
+# Report a Source/Destination Tag
 
-## Report a Source/Destination Tag
-
-### Description
+## Description
 
 Reports either:
 1. A tag of the current player by another player, or
@@ -14,25 +12,25 @@ To successfully complete a tag, a tag report must be sent by each player with 20
 
 See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki/Player-Names).
 
-### Request
+## Request
 
-#### Method
+### Method
 
 `POST`
 
-#### Mapping
+### Mapping
 
 `/tag/{reporting_player_name}`
 
-#### Headers
+### Headers
 
 | Field | Value(s) |
 | --- | --- |
 | Content-Type | application/json |
 
-#### JSON body
+### JSON body
 
-##### Being tagged by another player
+#### Being tagged by another player
 
 ```
 {
@@ -40,7 +38,7 @@ See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki
 }
 ```
 
-##### Tagging another player
+#### Tagging another player
 
 ```
 {
@@ -48,9 +46,9 @@ See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki
 }
 ```
 
-### Response
+## Response
 
-#### Codes
+### Codes
 
 | HTTP Status Code | Meanings |
 | --- | --- |
@@ -65,7 +63,7 @@ See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki
 |  | The reporting Player or source/destination Player is not active in the game |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 
 ```
 {

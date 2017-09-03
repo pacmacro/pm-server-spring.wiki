@@ -13,13 +13,13 @@ Returns the Pac Macro home page.
 
 ## Response
 
-## Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved the home page succesfully |
 | `500 Internal Server Error` | The server crapped itself |
 
-## JSON body
+### JSON body
 ```
 {
 	"Welcome to the Pac Macro server!"

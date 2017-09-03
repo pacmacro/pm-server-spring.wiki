@@ -1,31 +1,29 @@
-# API Documentation for Game Administration
-
 These endpoints should be used sparingly and not for generic game control as they bypass standard game flow to manually manipulate the game information.
 
-## Reset All Pacdots
+# Reset All Pacdots
 
-### Description
+## Description
 Resets all pacdots to uneaten status.
 
 This operation is idempotent (i.e. sending this request multiple times will yield the same result).
 
-### Request
+## Request
 
-#### Method
+### Method
 `POST`
 
-#### Mapping
+### Mapping
 `/admin/pacdots/reset`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `201 Created` | Reset all pacdots successfully |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 {
 }

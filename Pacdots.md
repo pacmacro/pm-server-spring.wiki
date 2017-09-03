@@ -1,6 +1,6 @@
 # API Documentation for Pacdots
 
-## Get Game Score
+## Get Game Score (DEPRECATED)
 
 ### Description
 

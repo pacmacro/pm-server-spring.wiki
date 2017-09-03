@@ -18,7 +18,7 @@ As of the moment, gameflow consists entirely of the following combination of adm
   * The Pacdot within proximity changed to `eaten == true` (automatic)
 * Pacman eats a Powerdot (i.e. Pacman's location is updated to be near a Powerdot while the game state is `IN_PROGRESS`)
   * No change to game state
-  * Pacman's state changed from `ACTIVE` to `POWERUP` for 30 seconds, then back to `ACTIVE` (automatic)
+  * Pacman's state changed from `ACTIVE` to `POWERUP` for 60 seconds, then back to `ACTIVE` (automatic)
   * The Powerdot within proximity changed to `eaten == true` (automatic)
 * Pacman eats all Pacdots and Powerdots
   * Game state changed from `IN_PROGRESS` to `FINISHED_PACMAN_WIN` (automatic)

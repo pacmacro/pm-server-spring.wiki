@@ -1,10 +1,8 @@
-# API Documentation for Pacdots
-
-## Get Pacdot Count
+# Get Pacdot Count
 
 *Note:* Before the game begins, all Pacdots will be initialized and uneaten.
 
-### Description
+## Description
 Retrieves the following statistics:
 * Total number of Pacdots
 * Number of Pacdots which have been eaten
@@ -13,24 +11,24 @@ Retrieves the following statistics:
 
 A Powerdot is classified as a type of Pacdot.
 
-### Request
+## Request
 
-#### Method
+### Method
 `GET`
 
-#### Mapping
+### Mapping
 
 `/pacdots/count`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved Pacdot counts succesfully |
 | `500 Internal Server Error` | An error occurred which could not be resolved |
 
-#### JSON body
+### JSON body
 ```
 {
 	"total" : 30,
@@ -42,29 +40,29 @@ A Powerdot is classified as a type of Pacdot.
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacdots/get_pacdot_count.sh)
 
-## Get Uneaten Pacdots
+# Get Uneaten Pacdots
 
-### Description
+## Description
 Retrieves the locations of all uneaten Pacdots and whether they are a Powerdot.
 
-### Request
+## Request
 
-#### Method
+### Method
 `GET`
 
-#### Mapping
+### Mapping
 
 `/pacdots/uneaten`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved all uneaten Pacdots succesfully |
 | `500 Internal Server Error` | An error occurred which could not be resolved |
 
-#### JSON body
+### JSON body
 ```
 [
 	{
@@ -86,29 +84,29 @@ Retrieves the locations of all uneaten Pacdots and whether they are a Powerdot.
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/pacdots/get_uneaten_pacdots.sh)
 
-## Get All Pacdots
+# Get All Pacdots
 
-### Description
+## Description
 Retrieves the locations of all Pacdots, whether they have been eaten, and whether they are a Powerdot.
 
-### Request
+## Request
 
-#### Method
+### Method
 `GET`
 
-#### Mapping
+### Mapping
 
 `/pacdots`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved all Pacdots succesfully |
 | `500 Internal Server Error` | An error occurred which could not be resolved |
 
-#### JSON body
+### JSON body
 ```
 [
 	{

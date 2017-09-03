@@ -1,29 +1,27 @@
-# API Documentation for Players
+# Select a Player
 
-## Select a Player
-
-### Description
+## Description
 Selects a Player at the given location (represented by a latitude/longitude pair).
 
 The Player's state is changed from `UNINITIALIZED` to `READY`. The Player should not have already been [selected](https://github.com/pacmacro/pm-server/wiki/States).
 
 See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki/Player-Names).
 
-### Request
+## Request
 
-#### Method
+### Method
 `POST`
 
-#### Mapping
+### Mapping
 `/player/{player_name}`
 
-#### Headers
+### Headers
 
 | Field | Value(s) |
 | --- | --- |
 | Content-Type | application/json |
 
-#### JSON body
+### JSON body
 ```
 {
 	"latitude" : 12345.54321,
@@ -31,9 +29,9 @@ See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki
 }
 ```
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Selected Player successfully |
@@ -42,7 +40,7 @@ See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki
 | `409 Conflict` | The Player has already been selected |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 {
 }
@@ -50,9 +48,9 @@ See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/post_select_player.sh)
 
-## Deselect a Player
+# Deselect a Player
 
-### Description
+## Description
 Deselects the given player, allowing it to be selectable by another team.
 
 The Player's state is changed from any other state to `UNINITIALIZED`. The Player have already been [selected](https://github.com/pacmacro/pm-server/wiki/States).
@@ -61,18 +59,18 @@ See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki
 
 The Player's location will be reset to (0.0, 0.0).
 
-### Request
+## Request
 
-#### Method
+### Method
 `DELETE`
 
-#### Mapping
+### Mapping
 
 `/player/{player_name}`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Deselected Player successfully |
@@ -80,7 +78,7 @@ The Player's location will be reset to (0.0, 0.0).
 | `404 Not Found` | The given name was invalid |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 {
 }
@@ -88,33 +86,33 @@ The Player's location will be reset to (0.0, 0.0).
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/delete_deselect_player.sh)
 
-## Get a Player's location
+# Get a Player's location
 
-### Description
+## Description
 Returns the current location of the Player as a latitude/longitude pair.
 
 See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki/Player-Names).
 
 If a player is at the location (0.0, 0.0), they are in the`UNINITIALIZED` state.
 
-### Request
+## Request
 
-#### Method
+### Method
 `GET`
 
-#### Mapping
+### Mapping
 `/player/{player_name}/location`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved Player's location successfully |
 | `404 Not Found` | The given name was invalid |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 {
 	"latitude" : 135.79,
@@ -124,30 +122,30 @@ If a player is at the location (0.0, 0.0), they are in the`UNINITIALIZED` state.
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/get_player_location.sh)
 
-## Get all Players' locations
+# Get all Players' locations
 
-### Description
+## Description
 Returns a list of all Players' names and locations, as latitude/longitude pairs.
 
 If a player is at the location (0.0, 0.0), they are in the`UNINITIALIZED` state.
 
-### Request
+## Request
 
-#### Method
+### Method
 `GET`
 
-#### Mapping
+### Mapping
 `/player/locations`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved all Players' locations successfully |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 [
 	{
@@ -190,33 +188,33 @@ If a player is at the location (0.0, 0.0), they are in the`UNINITIALIZED` state.
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/get_all_player_locations.sh)
 
-## Get a Player's state
+# Get a Player's state
 
-### Description
+## Description
 Returns the current state of the Player.
 
 See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki/Player-Names).
 
 See the [possible states for a Player](https://github.com/pacmacro/pm-server/wiki/States).
 
-### Request
+## Request
 
-#### Method
+### Method
 `GET`
 
-#### Mapping
+### Mapping
 `/player/{player_name}/state`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved Player's state successfully |
 | `404 Not Found` | The given name was invalid |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 {
 	"state" : "UNINITIALIZED"
@@ -225,32 +223,32 @@ See the [possible states for a Player](https://github.com/pacmacro/pm-server/wik
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/get_player_state.sh)
 
-## Get all Players' states
+# Get all Players' states
 
-### Description
+## Description
 Returns a list of all Players' names and states.
 
 See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki/Player-Names).
 
 See the [possible states for a Player](https://github.com/pacmacro/pm-server/wiki/States).
 
-### Request
+## Request
 
-#### Method
+### Method
 `GET`
 
-#### Mapping
+### Mapping
 `/player/states`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved states of all Players successfully |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 [
 	{
@@ -278,32 +276,32 @@ See the [possible states for a Player](https://github.com/pacmacro/pm-server/wik
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/get_all_player_states.sh)
 
-## Get all Players' Details
+# Get all Players' Details
 
-### Description
+## Description
 Returns a list of all Players' details (i.e. name, state, location).
 
 See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki/Player-Names).
 
 See the [possible states for a Player](https://github.com/pacmacro/pm-server/wiki/States).
 
-### Request
+## Request
 
-#### Method
+### Method
 `GET`
 
-#### Mapping
+### Mapping
 `/player/details`
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Retrieved details of all Players successfully |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 [
 	{
@@ -351,9 +349,9 @@ See the [possible states for a Player](https://github.com/pacmacro/pm-server/wik
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/get_all_player_details.sh)
 
-## Set a Player's location
+# Set a Player's location
 
-### Description
+## Description
 Updates the location of a Player to a new latitude/longitude pair.
 
 Updating Pacman's location while the game state is `IN_PROGRESS` and the Pacman is in the `ACTIVE` state will eat any Pacdots and Powerdots within a set distance (0.0005°; 40 metres; length of a mid-sized building) of the new location. If a Powerdot is eaten, the Pacman will be placed in the `POWERUP` state for a set period of time (60 seconds).
@@ -364,21 +362,21 @@ The Player must be not be unselected (i.e. `UNINITIALIZED`).
 
 This operation is idempotent (i.e. a Player may be set to the same location they are currently at).
 
-### Request
+## Request
 
-#### Method
+### Method
 `PUT`
 
-#### Mapping
+### Mapping
 `/player/{player_name}/location`
 
-#### Headers
+### Headers
 
 | Field | Value(s) |
 | --- | --- |
 | Content-Type | application/json |
 
-#### JSON body
+### JSON body
 ```
 {
 	"latitude" : 12345.54321,
@@ -386,9 +384,9 @@ This operation is idempotent (i.e. a Player may be set to the same location they
 }
 ```
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Changed Player's location successfully |
@@ -397,7 +395,7 @@ This operation is idempotent (i.e. a Player may be set to the same location they
 | `409 Conflict` | The Player has not been selected/initialized yet |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 {
 }
@@ -405,9 +403,9 @@ This operation is idempotent (i.e. a Player may be set to the same location they
 
 [Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/player/put_player_location.sh)
 
-## Set a Player's state [ DEPRECATED | Will be moved to Administrative Endpoint ]
+# Set a Player's state [ DEPRECATED | Will be moved to Administrative Endpoint ]
 
-### Description
+## Description
 Updates the state of a Player.
 
 See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki/Player-Names).
@@ -418,30 +416,30 @@ This operation cannot change a Player's state to or from state `UNINITIALIZED` (
 
 This operation is idempotent (i.e. a Player may be set to the same state they are currently in).
 
-### Request
+## Request
 
-#### Method
+### Method
 `PUT`
 
-#### Mapping
+### Mapping
 `/player/{player_name}/state`
 
-#### Headers
+### Headers
 
 | Field | Value(s) |
 | --- | --- |
 | Content-Type | application/json |
 
-#### JSON body
+### JSON body
 ```
 {
 	"state" : "READY"
 }
 ```
 
-### Response
+## Response
 
-#### Codes
+### Codes
 | HTTP Status Code | Meanings |
 | --- | --- |
 | `200 OK` | Changed Player's location successfully |
@@ -452,7 +450,7 @@ This operation is idempotent (i.e. a Player may be set to the same state they ar
 | | The given state was illegal for the current player (see [States](https://github.com/pacmacro/pm-server/wiki/States)). |
 | `500 Internal Server Error` | The server crapped itself |
 
-#### JSON body
+### JSON body
 ```
 {
 }

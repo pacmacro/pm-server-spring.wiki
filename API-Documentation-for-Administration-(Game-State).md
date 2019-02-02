@@ -1,35 +1,3 @@
-# Get Current State
-
-## Description
-Returns the current state of the game.
-
-See the [possible game states](https://github.com/pacmacro/pm-server/wiki/States).
-
-## Request
-
-### Method
-`GET`
-
-### Mapping
-`/admin/gamestate`
-
-## Response
-
-### Codes
-| HTTP Status Code | Meanings |
-| --- | --- |
-| `200 OK` | Retrieved game state successfully |
-| `500 Internal Server Error` | The server crapped itself |
-
-### JSON body
-```
-{
-	"state" : "INITIALIZING"
-}
-```
-
-[Example cURL call](https://github.com/pacmacro/pm-server/blob/master/api-calls/admin/gamestate/get_gamestate.sh)
-
 # Reset Game
 
 ## Description

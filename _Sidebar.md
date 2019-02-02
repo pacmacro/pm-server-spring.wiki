@@ -7,7 +7,7 @@
   * [SFU Burnaby Map](https://github.com/pacmacro/pm-server/wiki/SFU-Burnaby-Map)
 * [API Documentation](https://github.com/pacmacro/pm-server/wiki/API-Documentation)
   * [Home (API)](https://github.com/pacmacro/pm-server/wiki/API-Documentation-for-the-Home-Page)
-  * [Gamestate](https://github.com/pacmacro/pm-server/wiki/API-Documentation-for-Gamestate)
+  * [Game State](https://github.com/pacmacro/pm-server/wiki/API-Documentation-for-Game-State)
   * [Players](https://github.com/pacmacro/pm-server/wiki/API-Documentation-for-Players)
   * [Pacdots](https://github.com/pacmacro/pm-server/wiki/API-Documentation-for-Pacdots)
   * [Tagging](https://github.com/pacmacro/pm-server/wiki/API-Documentation-for-Tagging)

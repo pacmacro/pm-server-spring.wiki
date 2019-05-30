@@ -40,7 +40,7 @@ See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki
 
 See the [possible states for a Player](https://github.com/pacmacro/pm-server/wiki/States).
 
-This operation cannot change a Player's state to or from state `UNINITIALIZED` (see **Select a Player** and **Deselect a Player** on this page).
+This operation cannot change a Player's state to or from state `UNINITIALIZED`. To do so, see **Select a Player** and **Deselect a Player** in the [Players](https://github.com/pacmacro/pm-server/wiki/API-Documentation-for-Players) documentation.
 
 This operation is idempotent (i.e. a Player may be set to the same state they are currently in).
 

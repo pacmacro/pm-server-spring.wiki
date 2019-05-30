@@ -50,7 +50,7 @@ This operation is idempotent (i.e. a Player may be set to the same state they ar
 `PUT`
 
 ### Mapping
-`/player/{player_name}/state`
+`/admin/player/{player_name}/state`
 
 ### Headers
 

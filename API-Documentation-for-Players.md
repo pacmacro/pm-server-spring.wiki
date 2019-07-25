@@ -3,7 +3,9 @@
 ## Description
 Selects a Player at the given location (represented by a latitude/longitude pair).
 
-The Player's state is changed from `UNINITIALIZED` to `READY`. The Player should not have already been [selected](https://github.com/pacmacro/pm-server/wiki/States).
+If the game is not in progress or finished, then the The Player's state is changed from `UNINITIALIZED` to `READY`. If the game is in progress, then the Player's state is changed from `UNINITIALIZED` to `ACTIVE`.
+
+The Player should not have already been [selected](https://github.com/pacmacro/pm-server/wiki/States) or else an error will be returned.
 
 See the [possible names for a Player](https://github.com/pacmacro/pm-server/wiki/Player-Names).
 

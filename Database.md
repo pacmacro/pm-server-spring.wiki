@@ -1,8 +1,6 @@
 # Sketchy Database
 
-## Users
-
-it consists of 3 entities, which include the username (primary key), password, and admin(True/False)
+Our user database consists of 3 entities, which include the username (primary key), password, and admin(True/False)
 
 ![](img/UserDB.png)
 
